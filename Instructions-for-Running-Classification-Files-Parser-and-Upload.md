@@ -1,0 +1,13 @@
+#Requirements
+1.Python 2.7.8
+2.MySQL-python 1.2.5
+
+#Steps
+1.Download the files to be processed to a directory. Get the files from [here](http://www.google.com/googlebooks/uspto-patents-class.html). You want the mcfpat.zip and the ctaf.zip files.
+2.Unzip the files.
+3.Run the  parser_wrapper.py  script to parse the raw files into CSV files.
+  1.Help for the this script can be obtained by:  python parser_wrapper.py --help .
+  2.A complete example call might look like this:  D:\PatentsView-DB\Scripts\Raw_Data_Parsers> python parser_wrapper.py --uspc_create 1 --uspc_input-dir d:/data/smalltest/raw_class
+4.Run the  parser_wrapper.py  script to load the data from the CSV files into a MySQL database.
+  1.E.g.:  python parser_wrapper.py --uspc_upload 1 --uspc_upload_dir d:/data/smalltest/raw_class --mysql-host name_or_address_of_host --mysql-username your_username --mysql-passwd your_password --mysql-dbname target_database  
+
