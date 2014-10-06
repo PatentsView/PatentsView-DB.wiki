@@ -1,6 +1,6 @@
 #Requirements
 1.Python 2.7.8
-2.MySQL-python 1.2.5
+1.MySQL-python 1.2.5
 
 #Steps
 1.Download the files to be processed to a directory. Get the files from [here](http://www.google.com/googlebooks/uspto-patents-class.html). You want the mcfpat.zip and the ctaf.zip files.
