@@ -10,5 +10,5 @@
   1. Help for the this script can be obtained by:  python parser_wrapper.py --help .
   2. A complete example call might look like this:  D:\PatentsView-DB\Scripts\Raw_Data_Parsers> python parser_wrapper.py --uspc-create 1 --uspc-input-dir d:/data/smalltest/raw_class
 4. Run the  parser_wrapper.py  script to load the data from the CSV files into a MySQL database.
-  1. E.g.:  python parser_wrapper.py --uspc-upload 1 --uspc-upload-dir d:/data/smalltest/raw_class --mysql-host name_or_address_of_host --mysql-username your_username --mysql-passwd your_password --mysql-dbname target_database  
+  1. E.g.:  python parser_wrapper.py --uspc-upload 1 --uspc-upload-dir d:/data/smalltest/raw_class --mysql-host name_or_address_of_host --mysql-username your_username --mysql-passwd your_password --uspc-appdb target_apps_database --uspc-patdb target_grants_database  
 
