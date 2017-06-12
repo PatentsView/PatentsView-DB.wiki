@@ -1,8 +1,8 @@
-#Requirements
+# Requirements
 1. Python 2.7.8
 2. MySQL-python 1.2.5
 
-#Steps
+# Steps
 1. Download the files to be processed to a directory. Note that you should use separate directories for the two periods; don't mix files in the same input directory.
 2. Unzip the files.
 3. Run the `parser_wrapper.py` script to parse the raw files into CSV files.
