@@ -1,9 +1,9 @@
-#Requirements
+# Requirements
 1. Python 2.7.8
 2. MySQL-python 1.2.5
 3. Mechanize (installed using easy_install)
 
-#Steps
+# Steps
 1. Run the  parser_wrapper.py  script to parse the raw files into CSV files.
   1. Help for the this script can be obtained by:  python parser_wrapper.py --help .
   2. A complete example call might look like this:  D:\PatentsView-DB\Scripts\Raw_Data_Parsers> python parser_wrapper.py --uspc-create 1 --uspc-input-dir d:/data/smalltest/raw_class
